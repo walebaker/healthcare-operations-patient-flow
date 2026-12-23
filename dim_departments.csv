@@ -1,0 +1,6 @@
+department,sla_target_mins,daily_slot_capacity
+Emergency Medicine,60,45
+Oncology Outpatient,30,25
+Cardiology Clinic,30,28
+Orthopaedics,45,22
+Diagnostic Imaging,30,30
