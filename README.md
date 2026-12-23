@@ -17,6 +17,7 @@ Hospital outpatient clinics and emergency departments face persistent tension be
    * **Orthopaedics (12.3%)** and **Cardiology Clinic (10.0%)** recorded the highest Did-Not-Attend rates, representing substantial unutilized specialist consultation capacity.
 
 ![Healthcare Operations Python and SQL KPIs](healthcare_operations_kpis.png)
+![Power BI Interactive Executive Dashboard](powerbi_dashboard_preview.png)
 
 ---
 
