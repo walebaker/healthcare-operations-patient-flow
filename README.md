@@ -4,6 +4,7 @@
 Hospital outpatient clinics and emergency departments face persistent tension between clinical Service Level Agreement (SLA) wait-time targets, uneven weekday demand surges, and missed appointment (Did-Not-Attend / No-Show) leakage. Using a structured **12,000-encounter hospital service dataset** modeled across five clinical departments, this project combines **Python**, **SQL**, and a **Power BI star-schema data model** to diagnose flow bottlenecks and formulate actionable operational recommendations.
 
 ![Healthcare Operations and Patient Flow KPIs](healthcare_operations_kpis.png)
+![Power BI Interactive Executive Dashboard](powerbi_dashboard_preview.png)
 
 ---
 
